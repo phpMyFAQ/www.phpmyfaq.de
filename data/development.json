@@ -1,11 +1,11 @@
 {
-  "version": "4.2.0-RC.2",
+  "version": "4.2.0-RC.3",
   "zip": {
-    "filesize": 30.27,
-    "md5": "135f3a9b53239c21c93e40df9321b6a8"
+    "filesize": 30.61,
+    "md5": "f2c4aff248e03940700d47ffa76bec36"
   },
   "targz": {
-    "filesize": 24.52,
-    "md5": "58eefd8a5b12eb3bcdd8f21ff79f3ce2"
+    "filesize": 24.79,
+    "md5": "c2b916abb3fc8102b9962b406bc6ff20"
   }
 }

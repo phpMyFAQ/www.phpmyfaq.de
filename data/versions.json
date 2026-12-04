@@ -1,8 +1,8 @@
 {
-  "stable": "4.1.12",
-  "stable_released": "2026-11-16",
-  "development": "4.2.0-RC.2",
-  "development_released": "2026-11-16",
-  "nightly": "nightly-2026-11-29",
-  "nightly_released": "2026-11-29"
+  "stable": "4.1.13",
+  "stable_released": "2026-12-04",
+  "development": "4.2.0-RC.3",
+  "development_released": "2026-12-04",
+  "nightly": "nightly-2026-12-03",
+  "nightly_released": "2026-12-03"
 }

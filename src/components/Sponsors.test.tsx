@@ -3,14 +3,16 @@ import { render } from '@testing-library/react';
 import Sponsors, { activeSponsors } from './Sponsors';
 
 describe('activeSponsors', () => {
+  // Fixture instead of the real sponsor list, so renewing a deal does not break these tests.
+  const expiring = { text: 'expiring', href: 'https://example.com/expiring', expires: '2026-12-11' };
+
   it('keeps entries whose expiry date is today or later', () => {
-    const active = activeSponsors('2026-12-11');
-    expect(active.map((sponsor) => sponsor.href)).toContain('https://cashoutbettingsites.co.uk/');
+    expect(activeSponsors('2026-12-10', [expiring])).toEqual([expiring]);
+    expect(activeSponsors('2026-12-11', [expiring])).toEqual([expiring]);
   });
 
   it('drops entries once their expiry date has passed', () => {
-    const active = activeSponsors('2026-12-12');
-    expect(active.map((sponsor) => sponsor.href)).not.toContain('https://cashoutbettingsites.co.uk/');
+    expect(activeSponsors('2026-12-12', [expiring])).toEqual([]);
   });
 
   it('keeps entries without an expiry date', () => {

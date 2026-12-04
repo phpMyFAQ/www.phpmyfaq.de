@@ -30,7 +30,7 @@ const sponsors: Sponsor[] = [
     before: 'For the best in-play and cash out betting sites online, visit',
     text: 'cashoutbettingsites.co.uk',
     href: 'https://cashoutbettingsites.co.uk/',
-    expires: '2026-12-11',
+    expires: '2027-12-11',
   },
   {
     before: 'Schnelle und sichere Zahlungen auch in Online Spielotheken mit',
@@ -49,12 +49,12 @@ const sponsors: Sponsor[] = [
   {
     text: 'nettikasinot',
     href: 'http://fi.parhaatuudetkasinot.com/nettikasinot',
-    expires: '2026-12-09',
+    expires: '2027-12-09',
   },
   {
     text: 'casino recensies',
     href: 'https://nieuwe-casinos.net/casino-reviews',
-    expires: '2026-12-09',
+    expires: '2027-12-09',
   },
 ];
 

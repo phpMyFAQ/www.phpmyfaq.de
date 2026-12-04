@@ -5,7 +5,7 @@ description: User visible changes in phpMyFAQ releases since 2001 until today
 
 ## phpMyFAQ 4.2.x
 
-### phpMyFAQ 4.2.0-RC.2 - 2026-11-16 {#4.2.0-RC.2}
+### phpMyFAQ 4.2.0-RC.3 - 2026-12-04 {#4.2.0-RC.3}
 
 - changed PHP requirement to PHP 8.4 or later
 - added Symfony Router for frontend
@@ -68,6 +68,12 @@ description: User visible changes in phpMyFAQ releases since 2001 until today
 - fixed bugs
 
 ## phpMyFAQ 4.1.x
+
+### phpMyFAQ 4.1.13 - 2026-12-04 {#4.1.13}
+
+- fixed security vulnerabilities
+- updated third party dependencies
+- fixed bugs
 
 ### phpMyFAQ 4.1.12 - 2026-11-16 {#4.1.12}
 

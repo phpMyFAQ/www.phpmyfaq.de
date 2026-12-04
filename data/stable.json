@@ -1,11 +1,11 @@
 {
-  "version": "4.1.12",
+  "version": "4.1.13",
   "zip": {
-    "filesize": 21.02,
-    "md5": "887432a16efc2690631470f8f32649bb"
+    "filesize": 21.08,
+    "md5": "062dcd0fae81d4005ff9b0ada34377fa"
   },
   "targz": {
-    "filesize": 17.22,
-    "md5": "b458413deec5f88712bd9b119f191614"
+    "filesize": 17.28,
+    "md5": "c0a59aa8c33e996fcda5b67de0df6a88"
   }
 }
