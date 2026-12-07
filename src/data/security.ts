@@ -19,7 +19,8 @@ export interface SupportedVersion {
 // The rule applies from 4.1.x onwards. 4.0.x and 3.2.x predate it and carry the
 // date of their last release: 4.0.19 on 2026-03-12, 3.2.10 on 2024-11-09.
 export const supportedVersions: SupportedVersion[] = [
-  { version: '4.2.x', status: 'Active development', securityUntil: '—', php: '8.4+' },
+  { version: '4.3.x', status: 'Active development', securityUntil: '—', php: '8.5+' },
+  { version: '4.2.x', status: 'Release candidate', securityUntil: '—', php: '8.4+' },
   { version: '4.1.x', status: 'Active support', securityUntil: '2027-03-12', php: '8.3+' },
   { version: '4.0.x', status: 'End of life', securityUntil: 'ended 2026-03-12', php: '8.2+' },
   { version: '3.2.x', status: 'End of life', securityUntil: 'ended 2024-11-09', php: '—' },

@@ -11,7 +11,8 @@ describe('renderSupportedVersionsTable', () => {
     expect(lines).toHaveLength(supportedVersions.length + 2);
     expect(lines[0]).toBe('| Version | Status | Security fixes until | PHP |');
     expect(lines[1]).toBe('| --- | --- | --- | --- |');
-    expect(lines[2]).toBe('| 4.2.x | Active development | — | 8.4+ |');
+    expect(lines[2]).toBe('| 4.3.x | Active development | — | 8.5+ |');
+    expect(lines[3]).toBe('| 4.2.x | Release candidate | — | 8.4+ |');
   });
 });
 

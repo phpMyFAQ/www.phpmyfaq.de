@@ -16,7 +16,7 @@ const current = documentedLines()
   .map((line) => ({
     version: line.version,
     href: line.url,
-    note: `${line.status === 'Active development' ? 'In development, ' : ''}PHP ${line.php.replace(/\+$/, '')} or later`,
+    note: `${line.status === 'Active development' ? 'In development, ' : line.status === 'Release candidate' ? 'Release candidate, ' : ''}PHP ${line.php.replace(/\+$/, '')} or later`,
   }));
 
 // Lines that reached end of life. Those still in the support table have their

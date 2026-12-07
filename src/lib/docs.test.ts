@@ -5,7 +5,8 @@ import { docsUrlFor, documentedLines, isEndOfLife } from './docs';
 
 describe('docsUrlFor', () => {
   it('documents the development line from the main branch and the others from their release branch', () => {
-    expect(docsUrlFor('4.2.x')).toBe('https://phpmyfaq.readthedocs.io/en/main/');
+    expect(docsUrlFor('4.3.x')).toBe('https://phpmyfaq.readthedocs.io/en/main/');
+    expect(docsUrlFor('4.2.x')).toBe('https://phpmyfaq.readthedocs.io/en/4.2/');
     expect(docsUrlFor('4.1')).toBe('https://phpmyfaq.readthedocs.io/en/4.1/');
     expect(docsUrlFor('3.2.x')).toBe('https://phpmyfaq.readthedocs.io/en/3.2/');
   });
@@ -27,12 +28,13 @@ describe('documentedLines', () => {
   it('lists every supported line in table order with its PHP requirement', () => {
     const lines = documentedLines();
     expect(lines.map((l) => l.version)).toEqual(supportedVersions.map((v) => v.version.replace(/\.x$/, '')));
-    expect(lines[0]).toMatchObject({ version: '4.2', php: '8.4+', status: 'Active development' });
+    expect(lines[0]).toMatchObject({ version: '4.3', php: '8.5+', status: 'Active development' });
+    expect(lines[1]).toMatchObject({ version: '4.2', php: '8.4+', status: 'Release candidate' });
   });
 
   it('tells maintained lines from end-of-life ones', () => {
     const lines = documentedLines();
-    expect(lines.filter((l) => !isEndOfLife(l)).map((l) => l.version)).toEqual(['4.2', '4.1']);
+    expect(lines.filter((l) => !isEndOfLife(l)).map((l) => l.version)).toEqual(['4.3', '4.2', '4.1']);
     expect(lines.filter(isEndOfLife).map((l) => l.version)).toEqual(['4.0', '3.2']);
   });
 });

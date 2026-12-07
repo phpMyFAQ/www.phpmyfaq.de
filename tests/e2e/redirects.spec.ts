@@ -5,7 +5,10 @@ import { test, expect } from '@playwright/test';
 test.describe('Redirects', () => {
   test('sends the documentation of maintained release lines to Read the Docs', async ({ request }) => {
     const expected = [
-      ['/docs/4.2/', 'https://phpmyfaq.readthedocs.io/en/main/'],
+      ['/docs/4.3/', 'https://phpmyfaq.readthedocs.io/en/main/'],
+      ['/docs/4.3', 'https://phpmyfaq.readthedocs.io/en/main/'],
+      ['/docs/4.2/', 'https://phpmyfaq.readthedocs.io/en/4.2/'],
+      ['/docs/4.2', 'https://phpmyfaq.readthedocs.io/en/4.2/'],
       ['/docs/4.1/', 'https://phpmyfaq.readthedocs.io/en/4.1/'],
       ['/docs/4.1', 'https://phpmyfaq.readthedocs.io/en/4.1/'],
       ['/docs/4.0/', 'https://phpmyfaq.readthedocs.io/en/4.0/'],

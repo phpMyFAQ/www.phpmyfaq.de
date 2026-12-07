@@ -13,6 +13,7 @@ export const metadata: Metadata = generatePageMetadata(
 // What the status in the support table means for a reader of the manual.
 function statusNote(status: string): string {
   if (status === 'Active development') return 'Development version';
+  if (status === 'Release candidate') return 'Release candidate';
   if (status === 'Active support') return 'Current stable release';
   return 'Previous release line';
 }
