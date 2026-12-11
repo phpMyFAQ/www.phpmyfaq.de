@@ -9,6 +9,7 @@ const pages = [
   '/features/',
   '/documentation/',
   '/support/',
+  '/support/cost/',
   '/requirements/',
   '/references/',
   '/demo/',

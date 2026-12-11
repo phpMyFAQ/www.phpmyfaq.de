@@ -15,6 +15,7 @@ test.describe('All Pages Accessibility Tests', () => {
     { path: '/features', title: 'Features - phpMyFAQ' },
     { path: '/documentation', title: 'Documentation - phpMyFAQ' },
     { path: '/support', title: 'Support - phpMyFAQ' },
+    { path: '/support/cost', title: 'Cost of Professional Support - phpMyFAQ' },
     { path: '/requirements', title: 'Requirements - phpMyFAQ' },
     { path: '/changelog', title: 'Changelog - phpMyFAQ' },
     { path: '/advisories', title: 'List of Security Advisories - phpMyFAQ' },

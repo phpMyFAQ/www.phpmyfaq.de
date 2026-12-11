@@ -71,6 +71,9 @@ export default function SupportPage() {
             provision under the EU Cyber Resilience Act are documented in the{' '}
             <Link href="/security">Security Policy</Link>.
           </p>
+          <p className={styles.cardNote}>
+            <Link href="/support/cost/">See plans and prices</Link>
+          </p>
           <a href="mailto:thorsten@phpmyfaq.de" className={blocks.cta}>
             Contact Us
           </a>

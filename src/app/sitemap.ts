@@ -15,6 +15,7 @@ const staticPages: Entry[] = [
   { path: '/features/', priority: 0.8, changeFrequency: 'monthly' },
   { path: '/documentation/', priority: 0.8, changeFrequency: 'monthly' },
   { path: '/support/', priority: 0.7, changeFrequency: 'monthly' },
+  { path: '/support/cost/', priority: 0.6, changeFrequency: 'monthly' },
   { path: '/demo/', priority: 0.6, changeFrequency: 'monthly' },
   { path: '/requirements/', priority: 0.6, changeFrequency: 'monthly' },
   { path: '/changelog/', priority: 0.6, changeFrequency: 'weekly' },
