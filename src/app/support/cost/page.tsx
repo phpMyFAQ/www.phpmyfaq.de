@@ -152,7 +152,7 @@ export default function SupportCostPage() {
               <li>Everything in Professional</li>
               <li>Written SLA, response within {terms.enterpriseResponse}</li>
               <li>Early notice of security advisories</li>
-              <li>SBOM and defined support period per release</li>
+              <li>Defined support period per release</li>
               <li>Assisted major-version upgrades</li>
             </ul>
             <a href="#contact" className={`${blocks.ctaSecondary} ${styles.planAction}`}>
