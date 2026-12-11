@@ -60,8 +60,11 @@ export default async function DocsVersionPage({ params }: DocsVersionPageProps) 
   }
 
   return (
-    <PageLayout title={`phpMyFAQ ${version} Documentation`} searchSection="Documentation">
-      <Breadcrumb parent={{ href: '/docs', label: 'Documentation' }} current={version} />
+    <PageLayout
+      title={`phpMyFAQ ${version} Documentation`}
+      searchSection="Documentation"
+      eyebrow={<Breadcrumb parent={{ href: '/docs', label: 'Documentation' }} current={version} />}
+    >
       <div dangerouslySetInnerHTML={{ __html: content }} />
     </PageLayout>
   );

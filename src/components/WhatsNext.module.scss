@@ -45,3 +45,47 @@
     }
   }
 }
+// The nightly image, on the header's navy so the copy field keeps the
+// contrast it was built for in both themes.
+.nightly {
+  margin: 2rem 0;
+  padding: 1.5rem;
+  border-radius: 8px;
+  background: #1c1c2e;
+  color: white;
+
+  p.nightlyLabel {
+    margin: 0 0 0.75rem;
+    font-size: 0.9375rem;
+    color: rgba(255, 255, 255, 0.85);
+  }
+
+  p.nightlyLinks {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem 1.5rem;
+    margin: 1rem 0 0;
+
+    a,
+    a:hover {
+      color: #ffffff;
+      font-size: 0.875rem;
+      font-weight: 500;
+      text-decoration: underline;
+      text-underline-offset: 3px;
+    }
+  }
+}
+
+// Placed partner links: present, but quieter than the page content.
+p.partner.partner {
+  margin: 0 0 0.25rem;
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
+
+  a,
+  a:hover {
+    color: var(--color-text-muted);
+    text-decoration: underline;
+  }
+}

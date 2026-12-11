@@ -71,33 +71,31 @@ const questions = [
 
 export default function SupportCostPage() {
   return (
-    <PageLayout>
-      <Breadcrumb parent={{ href: '/support/', label: 'Support' }} current="Professional support" />
-
-      <header className={styles.hero}>
-        <h1>phpMyFAQ is free. Expert help has a clear price.</h1>
-        <p className={styles.heroText}>
-          The software stays open source under MPL 2.0, with no licence fees. If you need guaranteed answers, a defined
-          support period and someone who is accountable, this page shows what that costs.
-        </p>
-        <div className={blocks.actions}>
-          <a href="#plans" className={blocks.cta}>
-            Compare plans
-          </a>
-          <a href="#contact" className={blocks.ctaSecondary}>
-            Request a quote
-          </a>
-        </div>
-        <ul className={styles.signals}>
-          {trustSignals.map((signal) => (
-            <li key={signal}>
-              <Icon name="check" />
-              <span>{signal}</span>
-            </li>
-          ))}
-        </ul>
-      </header>
-
+    <PageLayout
+      title="phpMyFAQ is free. Expert help has a clear price."
+      description="The software stays open source under MPL 2.0, with no licence fees. If you need guaranteed answers, a defined support period and someone who is accountable, this page shows what that costs."
+      eyebrow={<Breadcrumb parent={{ href: '/support/', label: 'Support' }} current="Professional support" />}
+      headerExtra={
+        <>
+          <div className={blocks.actions}>
+            <a href="#plans" className={blocks.cta}>
+              Compare plans
+            </a>
+            <a href="#contact" className={blocks.ctaSecondary}>
+              Request a quote
+            </a>
+          </div>
+          <ul className={styles.signals}>
+            {trustSignals.map((signal) => (
+              <li key={signal}>
+                <Icon name="check" />
+                <span>{signal}</span>
+              </li>
+            ))}
+          </ul>
+        </>
+      }
+    >
       <section id="plans" className={styles.section} aria-labelledby="plans-heading">
         <h2 id="plans-heading" className={blocks.heading}>
           Support plans

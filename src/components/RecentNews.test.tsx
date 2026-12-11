@@ -43,7 +43,8 @@ describe('RecentNews', () => {
 
     render(<RecentNews />);
 
-    const link = screen.getByText('phpMyFAQ 4.1.0');
+    // The card title repeats the version, so ask for the link itself.
+    const link = screen.getByRole('link', { name: 'phpMyFAQ 4.1.0' });
     expect(link).toBeInTheDocument();
     expect(link.closest('a')).toHaveAttribute('href', '/download');
   });

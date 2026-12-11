@@ -4,6 +4,7 @@ import Showcase from '@/components/Showcase';
 import Highlights from '@/components/Highlights';
 import RecentNews from '@/components/RecentNews';
 import WhatsNext from '@/components/WhatsNext';
+import ClosingCta from '@/components/ClosingCta';
 import Sponsors from '@/components/Sponsors';
 import JsonLd from '@/components/JsonLd';
 import { requireVersions } from '@/lib/data';
@@ -19,6 +20,7 @@ export default function Home() {
       <Highlights />
       <RecentNews />
       <WhatsNext />
+      <ClosingCta />
       <Sponsors />
     </>
   );

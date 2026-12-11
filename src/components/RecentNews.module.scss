@@ -19,28 +19,69 @@
 }
 
 .card {
-  background: var(--color-bg-secondary);
+  position: relative;
+  overflow: hidden;
+  background: var(--color-bg);
   border: 1px solid var(--color-border);
   border-radius: 8px;
-  padding: 1.5rem;
+  padding: 1.75rem 1.5rem 1.5rem;
+  box-shadow: 0 1px 3px var(--color-shadow);
+  // A column, so "Read more" sits on the bottom edge of every card in a row.
+  display: flex;
+  flex-direction: column;
   transition:
-    border-color 0.2s ease,
-    box-shadow 0.2s ease;
+    transform 0.25s ease,
+    border-color 0.25s ease,
+    box-shadow 0.25s ease;
+
+  // The brand accent along the top edge.
+  &::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    height: 3px;
+    background: linear-gradient(90deg, var(--color-primary), var(--color-primary-light));
+  }
 
   &:hover {
+    transform: translateY(-4px);
     border-color: var(--color-primary);
-    box-shadow: 0 4px 16px var(--color-shadow);
+    box-shadow: 0 14px 30px var(--color-shadow);
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    transition: none;
+
+    &:hover {
+      transform: none;
+    }
   }
 }
 
+// The date as a pill in the brand tint.
 .date {
-  font-size: 0.8rem;
+  align-self: flex-start;
+  padding: 0.2rem 0.7rem;
+  border-radius: 999px;
+  background: rgba(255, 102, 0, 0.12);
+  font-size: 0.75rem;
   font-weight: 600;
   text-transform: uppercase;
-  letter-spacing: 0.08em;
-  color: var(--color-primary-text);
+  letter-spacing: 0.06em;
+  color: var(--color-primary-text-on-tint);
   margin-bottom: 0.875rem;
   font-family: 'Lato', sans-serif;
+}
+
+.title {
+  font-family: 'Lato', sans-serif;
+  font-size: 1.0625rem;
+  font-weight: 600;
+  line-height: 1.4;
+  color: var(--color-text);
+  margin: 0 0 0.75rem;
 }
 
 .content {
@@ -70,26 +111,25 @@
   }
 }
 
-// Long entries are cut after roughly six lines and faded into the card.
+// Long entries are cut after five lines with an ellipsis. Their paragraphs
+// run together, because a line clamp only works on inline content.
 .clamped {
-  position: relative;
-  max-height: 9.5rem;
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 5;
+  line-clamp: 5;
   overflow: hidden;
 
-  &::after {
-    content: '';
-    position: absolute;
-    left: 0;
-    right: 0;
-    bottom: 0;
-    height: 3rem;
-    background: linear-gradient(to bottom, transparent, var(--color-bg-secondary));
+  p {
+    display: inline;
   }
 }
 
 .more {
   display: inline-block;
-  margin-top: 0.875rem;
+  margin-top: auto;
+  padding-top: 0.875rem;
+  align-self: flex-start;
   font-size: 0.875rem;
   font-weight: 500;
   color: var(--color-primary-text);

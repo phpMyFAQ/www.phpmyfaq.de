@@ -3,16 +3,9 @@ import ScreenshotGallery, { Screenshot } from './ScreenshotGallery';
 import styles from './Showcase.module.scss';
 import blocks from './ContentBlocks.module.scss';
 
-// The public FAQ leads; the admin shots show the other half of the product.
-// The full set lives on the features page.
+// The hero already shows the public category overview, so the admin leads
+// here. The full set lives on the features page.
 const screenshots: Screenshot[] = [
-  {
-    src: '/images/screenshots/frontend-categories.webp',
-    width: 1800,
-    height: 1029,
-    alt: 'phpMyFAQ public category overview',
-    caption: 'The public FAQ: a clear category overview your visitors can browse and search.',
-  },
   {
     src: '/images/screenshots/admin-dashboard.webp',
     width: 1800,
@@ -26,6 +19,13 @@ const screenshots: Screenshot[] = [
     height: 1029,
     alt: 'phpMyFAQ FAQ editor with WYSIWYG editing',
     caption: 'The FAQ editor with WYSIWYG editing, SEO and permission tabs.',
+  },
+  {
+    src: '/images/screenshots/frontend-glossary.webp',
+    width: 1800,
+    height: 1029,
+    alt: 'phpMyFAQ public glossary',
+    caption: 'A built-in glossary explains recurring terms right where readers need them.',
   },
 ];
 

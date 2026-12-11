@@ -7,6 +7,10 @@ interface PageLayoutProps {
   children: React.ReactNode;
   title?: string;
   description?: string;
+  // Shown in the title band: above the title (a breadcrumb) and below the
+  // description (buttons, key facts).
+  eyebrow?: React.ReactNode;
+  headerExtra?: React.ReactNode;
   className?: string;
   // Section shown as a filter in the site search. Pagefind only indexes
   // elements marked data-pagefind-body, so the h1 and the content below are
@@ -19,6 +23,8 @@ export default function PageLayout({
   children,
   title,
   description,
+  eyebrow,
+  headerExtra,
   className = '',
   searchSection = 'Website',
   searchable = true,
@@ -27,14 +33,18 @@ export default function PageLayout({
     ? { 'data-pagefind-body': '', 'data-pagefind-filter': `section:${searchSection}` }
     : {};
   return (
-    <div className={styles.pageContainer}>
-      <div className={styles.container} {...indexAttributes}>
-        {(title || description) && (
-          <div className={styles.header}>
+    <div className={styles.pageContainer} {...indexAttributes}>
+      {(title || description) && (
+        <div className={styles.header}>
+          <div className={styles.container}>
+            {eyebrow}
             {title && <h1>{title}</h1>}
             {description && <p className={styles.description}>{description}</p>}
+            {headerExtra}
           </div>
-        )}
+        </div>
+      )}
+      <div className={styles.container}>
         <div className={`${styles.content} ${className}`}>{children}</div>
       </div>
     </div>

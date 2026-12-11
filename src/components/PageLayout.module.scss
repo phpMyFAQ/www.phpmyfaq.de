@@ -1,5 +1,5 @@
 .pageContainer {
-  padding: 3.5rem 0 4rem;
+  padding: 0 0 4rem;
   min-height: 60vh;
   background: var(--color-bg);
   transition: background 0.3s ease;
@@ -11,15 +11,34 @@
   padding: 0 1.5rem;
 }
 
+// The title band, in the look of the homepage hero. It redefines the theme
+// tokens for its dark background, so a breadcrumb, buttons or links placed in
+// it keep their contrast in both themes.
 .header {
-  margin-bottom: 2.5rem;
-  padding-bottom: 1.5rem;
-  border-bottom: 1px solid var(--color-border);
+  --color-text: #ffffff;
+  --color-text-muted: rgba(255, 255, 255, 0.78);
+  --color-primary-text: #ff8533;
+  --color-primary-dark: #ffaa66;
+  --color-border: rgba(255, 255, 255, 0.18);
+
+  padding: 3rem 0 3.25rem;
+  background: var(--hero-background);
+  color: var(--color-text);
+  // Keeps the band's edge visible against the dark theme's page background.
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08);
+
+  @media (max-width: 640px) {
+    padding: 2.25rem 0 2.5rem;
+  }
 
   h1 {
     font-size: clamp(1.75rem, 4vw, 2.75rem);
     font-weight: 400;
-    margin-bottom: 0.75rem;
+    line-height: 1.2;
+    letter-spacing: -0.5px;
+    text-wrap: balance;
+    max-width: 820px;
+    margin: 0;
     color: var(--color-text);
   }
 
@@ -28,10 +47,12 @@
     color: var(--color-text-muted);
     max-width: 720px;
     line-height: 1.65;
+    margin: 0.75rem 0 0;
   }
 }
 
 .content {
+  padding-top: 3rem;
   color: var(--color-text);
 
   h2 {

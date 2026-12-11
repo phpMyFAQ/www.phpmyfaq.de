@@ -4,7 +4,7 @@ test.describe('Navigation Tests', () => {
   test('homepage loads correctly', async ({ page }) => {
     await page.goto('/');
     await expect(page).toHaveTitle(/phpMyFAQ/);
-    await expect(page.locator('h1.title')).toContainText('phpMyFAQ 4.1');
+    await expect(page.locator('h1.title')).toContainText('The open source FAQ system you host yourself');
     await expect(page.locator('p.intro')).toContainText('mobile-friendly');
     // The hero also links the pre-release to /download/#development, so scope
     // the check to the call-to-action buttons.
@@ -33,7 +33,7 @@ test.describe('Navigation Tests', () => {
     await page.goto('/features');
     await page.click('a[href="/"] img[alt="Logo of phpMyFAQ"]');
     await expect(page).toHaveURL('/');
-    await expect(page.locator('h1.title')).toContainText('phpMyFAQ 4.1');
+    await expect(page.locator('h1.title')).toContainText('The open source FAQ system you host yourself');
   });
 
   test('footer links are present', async ({ page }) => {

@@ -1,6 +1,11 @@
+// A tinted band, so the white cards stand out and the page gets a rhythm
+// between its white sections. The cards are the shared ones.
 .section {
-  padding: 3rem 0 1rem;
-  background: var(--color-bg);
+  margin-top: 3.5rem;
+  padding: 4rem 0;
+  background: var(--color-bg-secondary);
+  border-top: 1px solid var(--color-border);
+  border-bottom: 1px solid var(--color-border);
 }
 
 .footer {

@@ -83,12 +83,17 @@ export default async function SecurityAdvisoryPage({ params }: SecurityAdvisoryP
   const html = parseAdvisoryToHTML(advisoryData.content);
 
   return (
-    <PageLayout title={advisoryData.title} searchSection="Security">
+    <PageLayout
+      title={advisoryData.title}
+      searchSection="Security"
+      eyebrow={
+        <Breadcrumb
+          parent={{ href: '/advisories', label: 'Security Advisories' }}
+          current={`Security Advisory ${advisory.replace('advisory-', '')}`}
+        />
+      }
+    >
       <JsonLd data={securityAdvisoryArticle(advisory, advisoryData.title, advisoryData.description)} />
-      <Breadcrumb
-        parent={{ href: '/advisories', label: 'Security Advisories' }}
-        current={`Security Advisory ${advisory.replace('advisory-', '')}`}
-      />
       <div className={styles.advisoryBody} dangerouslySetInnerHTML={{ __html: html }} />
     </PageLayout>
   );

@@ -163,6 +163,9 @@ table {
   --color-text-muted: #5f6774;
   --color-border: #e5e7eb;
   --color-shadow: rgba(0, 0, 0, 0.08);
+  // The dark band behind the homepage hero and every page title: the
+  // header's navy with a glow in the brand orange. Same in both themes.
+  --hero-background: radial-gradient(ellipse at 90% 0%, rgba(255, 102, 0, 0.2), transparent 55%), #1c1c2e;
 }
 
 [data-theme='dark'] {
@@ -213,40 +216,75 @@ h6 {
   line-height: 1.3;
 }
 
+// The homepage hero: the header's navy with the brand orange as an accent.
 .promo {
-  background: linear-gradient(150deg, #b34700 0%, #e55a00 40%, #ff6600 100%);
+  background: var(--hero-background);
   color: white;
-  padding: 5rem 0 4.5rem;
-  text-align: center;
+  padding: 4.5rem 0 5rem;
+
+  @media (max-width: 992px) {
+    padding: 3.5rem 0 4rem;
+    text-align: center;
+  }
+}
+
+.promo-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+  gap: 3.5rem;
+  align-items: center;
+
+  @media (max-width: 992px) {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 3rem;
+  }
+}
+
+.promo .eyebrow {
+  margin: 0 0 1rem;
+  font-size: 0.8125rem;
+  font-weight: 600;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #ff8533;
 }
 
 .promo .title {
-  font-size: clamp(2.5rem, 5vw, 4rem);
-  margin-bottom: 1.25rem;
+  font-size: clamp(2.125rem, 4vw, 2.875rem);
+  text-wrap: balance;
+  margin: 0 0 1.25rem;
   font-weight: 400;
   letter-spacing: -0.5px;
+  line-height: 1.15;
+  color: white;
 }
 
 .promo .highlight {
-  color: rgba(0, 0, 0, 0.75);
-  font-weight: 600;
+  color: #ff8533;
 }
 
 .promo .intro {
-  font-size: 1.2rem;
-  margin-bottom: 2.5rem;
-  max-width: 560px;
-  margin-left: auto;
-  margin-right: auto;
-  opacity: 0.92;
+  font-size: 1.125rem;
+  margin: 0 0 2rem;
+  max-width: 520px;
+  color: rgba(255, 255, 255, 0.82);
   line-height: 1.65;
+
+  @media (max-width: 992px) {
+    margin-left: auto;
+    margin-right: auto;
+  }
 }
 
 .btns {
   display: flex;
-  justify-content: center;
+  flex-wrap: wrap;
   gap: 1rem;
   margin-bottom: 1.5rem;
+
+  @media (max-width: 992px) {
+    justify-content: center;
+  }
 
   @media (max-width: 480px) {
     flex-direction: column;
@@ -278,37 +316,33 @@ h6 {
   border: 2px solid transparent;
 }
 
+// Dark text on the brand fill: white on this orange misses WCAG AA.
 .promo .btn-light {
-  background: white;
-  color: #b84a00;
-  border-color: white;
+  background: #ff6600;
+  color: #1a1a2e;
+  border-color: #ff6600;
   font-weight: 600;
-  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
 
   &:hover {
-    background: #fff7f0;
+    background: #ff8533;
+    border-color: #ff8533;
+    color: #1a1a2e;
     transform: translateY(-2px);
-    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.25);
-    color: #cc4400;
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.35);
   }
 }
 
 .promo .btn-outline-light {
   background: transparent;
-  border: 2px solid rgba(255, 255, 255, 0.7);
+  border: 2px solid rgba(255, 255, 255, 0.45);
   color: white;
 
   &:hover {
-    background: rgba(255, 255, 255, 0.15);
+    background: rgba(255, 255, 255, 0.1);
     border-color: white;
     transform: translateY(-2px);
   }
-}
-
-.meta {
-  margin-top: 2.5rem;
-  padding-top: 2rem;
-  border-top: 1px solid rgba(255, 255, 255, 0.2);
 }
 
 .promo .security-notice {
@@ -316,8 +350,8 @@ h6 {
   margin: 0 0 1.5rem;
   padding: 0.5rem 1rem;
   border-radius: 6px;
-  background: rgba(0, 0, 0, 0.25);
-  border: 1px solid rgba(255, 255, 255, 0.4);
+  background: rgba(255, 102, 0, 0.14);
+  border: 1px solid rgba(255, 133, 51, 0.55);
   font-size: 0.95rem;
 
   a {
@@ -328,9 +362,13 @@ h6 {
 }
 
 .promo .release-note {
-  font-size: 0.95rem;
-  opacity: 0.9;
+  font-size: 0.9rem;
+  color: rgba(255, 255, 255, 0.72);
   margin: 0;
+
+  strong {
+    color: white;
+  }
 
   a {
     color: white;
@@ -339,27 +377,22 @@ h6 {
   }
 }
 
-.meta .meta-label {
-  font-size: 0.9rem;
-  opacity: 0.85;
-  margin: 0 0 0.75rem;
-}
+// The product screenshot, framed like a window on the dark background.
+.promo-visual {
+  margin: 0;
 
-.meta .meta-links {
-  display: flex;
-  justify-content: center;
-  gap: 1.5rem;
-  margin: 1rem 0 0;
-}
+  img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 1px solid rgba(255, 255, 255, 0.14);
+    box-shadow: 0 24px 60px rgba(0, 0, 0, 0.5);
+  }
 
-.meta a {
-  color: rgba(255, 255, 255, 0.85);
-  text-decoration: none;
-  font-size: 0.9rem;
-  font-weight: 500;
-
-  &:hover {
-    color: white;
+  @media (max-width: 992px) {
+    max-width: 640px;
+    margin: 0 auto;
   }
 }
 
@@ -379,8 +412,7 @@ h6 {
     }
   }
 
-  .promo a:not(.btn),
-  .meta a {
+  .promo a:not(.btn) {
     color: #ffffff;
 
     &:hover {
