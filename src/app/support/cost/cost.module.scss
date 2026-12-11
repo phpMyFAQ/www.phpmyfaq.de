@@ -3,8 +3,6 @@
 
 .hero {
   margin-bottom: 3rem;
-  padding-bottom: 2rem;
-  border-bottom: 1px solid var(--color-border);
 
   // Same type as the PageLayout header, which is not used here because the
   // breadcrumb sits above the heading.
@@ -184,7 +182,6 @@ ul.checkList.checkList {
 
 .questions {
   max-width: 800px;
-  border-top: 1px solid var(--color-border);
 }
 
 .question {

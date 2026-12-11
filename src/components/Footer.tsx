@@ -51,7 +51,7 @@ export default function Footer() {
                   <Link href="/donations">Donations</Link>
                 </li>
                 <li>
-                  <Link href="/support/cost">Cost of professional support</Link>
+                  <Link href="/support/cost">Professional support</Link>
                 </li>
                 <li>
                   <Link href="/references">Who uses phpMyFAQ?</Link>

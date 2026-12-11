@@ -7,7 +7,7 @@ import blocks from '@/components/ContentBlocks.module.scss';
 import styles from './cost.module.scss';
 
 export const metadata: Metadata = generatePageMetadata(
-  'Cost of Professional Support',
+  'Professional Support',
   'phpMyFAQ is free and open source. See what professional support from the maintainers costs: annual support plans, fixed-price services and how to request a quote.',
 );
 
@@ -72,7 +72,7 @@ const questions = [
 export default function SupportCostPage() {
   return (
     <PageLayout>
-      <Breadcrumb parent={{ href: '/support/', label: 'Support' }} current="Cost of professional support" />
+      <Breadcrumb parent={{ href: '/support/', label: 'Support' }} current="Professional support" />
 
       <header className={styles.hero}>
         <h1>phpMyFAQ is free. Expert help has a clear price.</h1>
@@ -129,7 +129,7 @@ export default function SupportCostPage() {
             <p className={styles.badge}>Most teams</p>
             <h3>Professional</h3>
             <p className={styles.price}>
-              <strong>€499</strong> / year
+              <strong>€799</strong> / year
             </p>
             <ul className={blocks.list}>
               <li>Email support from the maintainers</li>
