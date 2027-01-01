@@ -40,7 +40,7 @@ test.describe('Navigation Tests', () => {
     await page.goto('/');
     await expect(page.locator('h3').filter({ hasText: 'Getting started' })).toBeVisible();
     await expect(page.locator('h3').filter({ hasText: 'Resources' })).toBeVisible();
-    await expect(page.locator('h3').filter({ hasText: 'Misc' })).toBeVisible();
+    await expect(page.locator('h3').filter({ hasText: 'Legal' })).toBeVisible();
     await expect(page.locator('.social-icons a[aria-label="phpMyFAQ at Github"]')).toBeVisible();
     await expect(page.locator('a[href="https://www.facebook.com/phpMyFAQ/"]')).toBeVisible();
     await expect(page.locator('a[href="https://discord.gg/wszhTceuNM"]')).toBeVisible();

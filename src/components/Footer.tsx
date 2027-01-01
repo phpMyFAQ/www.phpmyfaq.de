@@ -57,6 +57,9 @@ export default function Footer() {
                   <Link href="/references">Who uses phpMyFAQ?</Link>
                 </li>
                 <li>
+                  <Link href="/thankyou">Thank you</Link>
+                </li>
+                <li>
                   <Link href="/sovereignty">Digital Sovereignty</Link>
                 </li>
                 <li>
@@ -74,11 +77,8 @@ export default function Footer() {
               </ul>
             </div>
             <div>
-              <h3>Misc</h3>
+              <h3>Legal</h3>
               <ul>
-                <li>
-                  <Link href="/thankyou">Thank you!</Link>
-                </li>
                 <li>
                   <Link href="/terms">Terms of Service</Link>
                 </li>
@@ -92,7 +92,7 @@ export default function Footer() {
             </div>
           </div>
           <div className={styles.socialSection}>
-            <h3>Get Connected</h3>
+            <h3>Community</h3>
             <ul className={`${styles.socialIcons} social-icons`}>
               <li>
                 <a
@@ -137,8 +137,7 @@ export default function Footer() {
       <footer className={`${styles.footer} footer`}>
         <div className={styles.container}>
           <small className={styles.copyright}>
-            &copy; 2001-{currentYear} | Developed with <Icon name="heart" /> by Thorsten Rinne and the phpMyFAQ Team |
-            All rights reserved.
+            &copy; 2001-{currentYear} Thorsten Rinne and the phpMyFAQ Team. All rights reserved.
           </small>
         </div>
       </footer>

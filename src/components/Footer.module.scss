@@ -10,8 +10,6 @@
   h3 {
     color: var(--color-primary-text);
     font-size: 0.8rem;
-    text-transform: uppercase;
-    letter-spacing: 0.1em;
     font-weight: 600;
     margin-bottom: 1.25rem;
     font-family: 'Lato', sans-serif;
@@ -111,11 +109,6 @@
 
   .copyright {
     font-size: 0.85rem;
-
-    svg {
-      color: var(--color-primary);
-      margin: 0 0.2rem;
-    }
   }
 }
 

@@ -9,14 +9,14 @@ import { phpRequirementFor } from '@/data/security';
 const highlights = [
   {
     icon: 'search',
-    title: 'Search that finds answers',
+    title: 'Search',
     description:
       'Full-text search across all languages, popular-search reports and optional Elasticsearch or OpenSearch backends.',
   },
   {
     icon: 'globe',
-    title: 'Multilingual by design',
-    description: '40+ interface languages, per-FAQ translations, right-to-left layouts and machine translation.',
+    title: 'Multilingual',
+    description: '43 interface languages, per-FAQ translations, right-to-left layouts and machine translation.',
   },
   {
     icon: 'user-shield',
@@ -26,17 +26,17 @@ const highlights = [
   },
   {
     icon: 'edit',
-    title: 'Editing without friction',
+    title: 'Editing',
     description: 'WYSIWYG editor, categories, attachments, glossary, comments, revisions and an editorial workflow.',
   },
   {
     icon: 'plug',
-    title: 'Built to integrate',
+    title: 'Integrations',
     description: 'REST API, an MCP server for AI clients, plugins, web push notifications and SBOMs for every release.',
   },
   {
     icon: 'server',
-    title: 'Runs on your stack',
+    title: 'Requirements and deployment',
     description: `PHP ${phpRequirementFor(requireVersions().stable)}, MySQL, MariaDB, PostgreSQL, SQLite or SQL Server. Deploy on a web server, Docker or Kubernetes.`,
   },
 ] satisfies { icon: IconName; title: string; description: string }[];
@@ -45,7 +45,7 @@ export default function Highlights() {
   return (
     <section className={styles.section}>
       <div className="container">
-        <h2 className={blocks.heading}>Everything a knowledge base needs</h2>
+        <h2 className={blocks.heading}>Features</h2>
         <div className={blocks.grid3}>
           {highlights.map((item) => (
             <article key={item.title} className={blocks.card}>

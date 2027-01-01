@@ -243,7 +243,7 @@ export default function FeaturesPage() {
         <li>
           <Icon name="check" />
           <span>
-            <Link href="/translations">40+ languages</Link> incl. RTL layouts for Arabic, Farsi, Urdu, and Hebrew
+            <Link href="/translations">43 languages</Link> incl. RTL layouts for Arabic, Farsi, Urdu, and Hebrew
           </span>
         </li>
         <li>
@@ -268,7 +268,7 @@ export default function FeaturesPage() {
         </li>
       </ul>
 
-      <h2 className={blocks.heading}>See it in action</h2>
+      <h2 className={blocks.heading}>Screenshots</h2>
       <ScreenshotGallery screenshots={screenshots} />
       <p>
         Screenshots show the upcoming phpMyFAQ 4.2 — want to click around yourself? Try the{' '}

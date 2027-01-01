@@ -75,7 +75,7 @@ test.describe('Security policy page', () => {
     await page.goto('/');
 
     // Scope to the footer links region itself (Footer.tsx's <section> holding the "Getting started" /
-    // "Resources" / "Misc" link lists), identified via its visually-hidden heading. This is deliberately
+    // "Resources" / "Legal" link lists), identified via its visually-hidden heading. This is deliberately
     // narrower than the page-wide search used before review: a link matching elsewhere on the homepage
     // (e.g. moved into the header nav) must NOT satisfy this assertion.
     const footerLinksRegion = page.locator('section', { has: page.getByText('Other interesting links') });

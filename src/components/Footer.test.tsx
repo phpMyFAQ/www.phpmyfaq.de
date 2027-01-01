@@ -15,8 +15,8 @@ describe('Footer', () => {
 
     expect(screen.getByText('Getting started')).toBeInTheDocument();
     expect(screen.getByText('Resources')).toBeInTheDocument();
-    expect(screen.getByText('Misc')).toBeInTheDocument();
-    expect(screen.getByText('Get Connected')).toBeInTheDocument();
+    expect(screen.getByText('Legal')).toBeInTheDocument();
+    expect(screen.getByText('Community')).toBeInTheDocument();
   });
 
   it('should render social media links', () => {

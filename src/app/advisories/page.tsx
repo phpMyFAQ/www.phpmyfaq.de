@@ -41,7 +41,7 @@ function AdvisoryCard({ advisory }: { advisory: AdvisorySummary }) {
     <Link href={`/security/${advisory.slug}`} className={styles.card}>
       <div className={styles.cardHead}>
         <span className={styles.date}>{formatDate(advisory.issuedOn || advisory.date)}</span>
-        <span className={`${styles.badge} ${riskClass(advisory.risk)}`}>{advisory.risk || 'Advisory'}</span>
+        {advisory.risk && <span className={`${styles.badge} ${riskClass(advisory.risk)}`}>{advisory.risk}</span>}
       </div>
       <h3 className={styles.title}>{cleanTitle}</h3>
       {advisory.description && <p className={styles.description}>{advisory.description}</p>}
@@ -78,9 +78,6 @@ export default function AdvisoriesPage() {
         <section key={year} className={styles.yearSection}>
           <div className={styles.yearHeader}>
             <h2>{year}</h2>
-            <span className={styles.count}>
-              {advisories.length} {advisories.length === 1 ? 'advisory' : 'advisories'}
-            </span>
           </div>
           <div className={styles.grid}>
             {advisories.map((advisory) => (

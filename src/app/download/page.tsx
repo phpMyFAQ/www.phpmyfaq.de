@@ -43,18 +43,18 @@ function ReleaseCard({ id, version, released, info, recommended }: ReleaseCardPr
       {recommended ? (
         <div className={styles.label}>
           <Icon name="check-circle" />
-          Stable release · Recommended
+          Recommended stable release
         </div>
       ) : (
         <div className={`${styles.label} ${styles.labelMuted}`}>
           <Icon name="code-branch" />
-          Pre-release · For testing only
+          Pre-release for testing
         </div>
       )}
 
       <h2>phpMyFAQ {version}</h2>
       <p className={styles.meta}>
-        Released {formatReleaseDate(released)} · <Link href={`/changelog/#${version}`}>Release notes</Link>
+        Released {formatReleaseDate(released)}. <Link href={`/changelog/#${version}`}>Release notes</Link>
       </p>
 
       <p>

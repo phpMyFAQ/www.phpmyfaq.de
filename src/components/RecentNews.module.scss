@@ -42,7 +42,7 @@
     left: 0;
     right: 0;
     height: 3px;
-    background: linear-gradient(90deg, var(--color-primary), var(--color-primary-light));
+    background: var(--color-primary);
   }
 
   &:hover {
@@ -60,17 +60,9 @@
   }
 }
 
-// The date as a pill in the brand tint.
 .date {
-  align-self: flex-start;
-  padding: 0.2rem 0.7rem;
-  border-radius: 999px;
-  background: rgba(255, 102, 0, 0.12);
-  font-size: 0.75rem;
-  font-weight: 600;
-  text-transform: uppercase;
-  letter-spacing: 0.06em;
-  color: var(--color-primary-text-on-tint);
+  font-size: 0.8125rem;
+  color: var(--color-text-muted);
   margin-bottom: 0.875rem;
   font-family: 'Lato', sans-serif;
 }

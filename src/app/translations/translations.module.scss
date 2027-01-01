@@ -18,44 +18,6 @@
   }
 }
 
-.stats {
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 1rem;
-  margin: 2.5rem auto 3rem;
-  max-width: 720px;
-
-  @media (max-width: 640px) {
-    grid-template-columns: 1fr;
-  }
-}
-
-.stat {
-  background: var(--color-bg-secondary);
-  border: 1px solid var(--color-border);
-  border-radius: 8px;
-  padding: 1.25rem 1rem;
-  text-align: center;
-
-  .value {
-    display: block;
-    font-size: 2rem;
-    font-weight: 600;
-    color: var(--color-primary-text);
-    line-height: 1;
-    margin-bottom: 0.35rem;
-    font-family: 'Cabin', sans-serif;
-  }
-
-  .label {
-    display: block;
-    font-size: 0.8rem;
-    text-transform: uppercase;
-    letter-spacing: 0.08em;
-    color: var(--color-text-muted);
-  }
-}
-
 .toolbar {
   display: flex;
   flex-wrap: wrap;
@@ -158,8 +120,6 @@
   font-family: 'Lato', monospace;
   font-size: 0.75rem;
   font-weight: 600;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
   color: var(--color-primary-text);
   flex-shrink: 0;
 }
@@ -192,17 +152,10 @@
 }
 
 .badge {
-  display: inline-block;
   margin-left: 0.4rem;
-  padding: 0.05rem 0.4rem;
-  background: rgba(255, 102, 0, 0.12);
-  color: var(--color-primary-text-on-tint);
-  border-radius: 3px;
-  font-size: 0.65rem;
-  font-weight: 600;
-  letter-spacing: 0.04em;
-  text-transform: uppercase;
-  vertical-align: middle;
+  color: var(--color-text-muted);
+  font-size: 0.8rem;
+  font-weight: 400;
 }
 
 .empty {

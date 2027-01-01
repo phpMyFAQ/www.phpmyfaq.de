@@ -164,8 +164,8 @@ table {
   --color-border: #e5e7eb;
   --color-shadow: rgba(0, 0, 0, 0.08);
   // The dark band behind the homepage hero and every page title: the
-  // header's navy with a glow in the brand orange. Same in both themes.
-  --hero-background: radial-gradient(ellipse at 90% 0%, rgba(255, 102, 0, 0.2), transparent 55%), #1c1c2e;
+  // header's navy. Same in both themes.
+  --hero-background: #1c1c2e;
 }
 
 [data-theme='dark'] {
@@ -238,15 +238,6 @@ h6 {
     grid-template-columns: minmax(0, 1fr);
     gap: 3rem;
   }
-}
-
-.promo .eyebrow {
-  margin: 0 0 1rem;
-  font-size: 0.8125rem;
-  font-weight: 600;
-  letter-spacing: 0.1em;
-  text-transform: uppercase;
-  color: #ff8533;
 }
 
 .promo .title {

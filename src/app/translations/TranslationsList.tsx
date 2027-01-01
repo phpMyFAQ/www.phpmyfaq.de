@@ -62,8 +62,6 @@ const languages: Language[] = [
 export default function TranslationsList() {
   const [query, setQuery] = useState('');
 
-  const rtlCount = useMemo(() => languages.filter((l) => l.rtl).length, []);
-
   const filtered = useMemo(() => {
     const q = query.trim().toLowerCase();
     if (!q) return languages;
@@ -79,26 +77,12 @@ export default function TranslationsList() {
   return (
     <>
       <p className={styles.intro}>
-        phpMyFAQ is fully internationalized. Translations are encoded in UTF-8 PHP files with plural-form support, work
-        seamlessly with PDF export, and include right-to-left layouts for Arabic, Farsi, Hebrew, and Urdu.
+        phpMyFAQ is available in {languages.length} languages. Translations are encoded in UTF-8 PHP files with
+        plural-form support, work seamlessly with PDF export, and include right-to-left layouts for Arabic, Farsi,
+        Hebrew, and Urdu.
       </p>
 
-      <div className={styles.stats}>
-        <div className={styles.stat}>
-          <span className={styles.value}>{languages.length}</span>
-          <span className={styles.label}>Languages</span>
-        </div>
-        <div className={styles.stat}>
-          <span className={styles.value}>{rtlCount}</span>
-          <span className={styles.label}>RTL Layouts</span>
-        </div>
-        <div className={styles.stat}>
-          <span className={styles.value}>UTF-8</span>
-          <span className={styles.label}>Encoding</span>
-        </div>
-      </div>
-
-      <h2 className={blocks.heading}>Supported Languages</h2>
+      <h2 className={blocks.heading}>Supported languages</h2>
 
       <div className={styles.toolbar}>
         <div className={styles.search}>

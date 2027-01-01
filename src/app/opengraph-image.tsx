@@ -16,7 +16,7 @@ export default function OpenGraphImage() {
         flexDirection: 'column',
         alignItems: 'center',
         justifyContent: 'center',
-        background: 'linear-gradient(150deg, #b34700 0%, #e55a00 40%, #ff6600 100%)',
+        background: '#e55a00',
         color: 'white',
         fontFamily: 'sans-serif',
       }}
@@ -26,7 +26,7 @@ export default function OpenGraphImage() {
         <span style={{ color: 'rgba(0, 0, 0, 0.75)', fontWeight: 700 }}>FAQ</span>
       </div>
       <div style={{ fontSize: 40, opacity: 0.92, marginTop: 24 }}>Open source FAQ web application</div>
-      <div style={{ fontSize: 28, opacity: 0.8, marginTop: 48 }}>Self-hosted · Free since 2001 · www.phpmyfaq.de</div>
+      <div style={{ fontSize: 28, opacity: 0.8, marginTop: 48 }}>Self-hosted and free since 2001</div>
     </div>,
     size,
   );

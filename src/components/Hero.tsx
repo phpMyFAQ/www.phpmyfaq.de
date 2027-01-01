@@ -3,10 +3,6 @@ import { formatReleaseDate, isDevelopmentAhead, requireVersions } from '@/lib/da
 import { phpRequirementFor } from '@/data/security';
 import { getCurrentSecurityNotice } from '@/lib/news';
 
-// "4.1.9" -> "4.1": the eyebrow names the release line, the exact version
-// goes in the release note below the buttons.
-const releaseLine = (version: string) => version.split('.').slice(0, 2).join('.');
-
 export default function Hero() {
   const versions = requireVersions();
   const showDevelopment = isDevelopmentAhead(versions.development, versions.stable);
@@ -17,7 +13,6 @@ export default function Hero() {
     <section className="promo">
       <div className="container promo-grid">
         <div>
-          <p className="eyebrow">phpMyFAQ {releaseLine(versions.stable)}</p>
           <h1 className="title">
             The open source FAQ system you <span className="highlight">host yourself</span>
           </h1>
@@ -43,11 +38,11 @@ export default function Hero() {
           </div>
 
           <p className="release-note">
-            Latest release: <strong>{versions.stable}</strong> ({formatReleaseDate(versions.stable_released)})
+            Latest release: <strong>{versions.stable}</strong> ({formatReleaseDate(versions.stable_released)}).
             {showDevelopment && (
               <>
                 {' '}
-                &middot; <Link href="/download/#development">Try {versions.development}</Link>
+                <Link href="/download/#development">Try {versions.development}</Link>
               </>
             )}
           </p>
